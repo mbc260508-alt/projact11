@@ -1,0 +1,58 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="페이지-1" id="_dwj5tXOlcPwr03isyHh">
+    <mxGraphModel dx="842" dy="556" grid="1" gridSize="5" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Ki20ODpeI5YQ3NEtC3K2-1" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="main" vertex="1">
+          <mxGeometry height="64" width="160" x="90" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="Ki20ODpeI5YQ3NEtC3K2-2" parent="Ki20ODpeI5YQ3NEtC3K2-1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ field: type" vertex="1">
+          <mxGeometry height="4" width="160" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="Ki20ODpeI5YQ3NEtC3K2-3" parent="Ki20ODpeI5YQ3NEtC3K2-1" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+          <mxGeometry height="8" width="160" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Ki20ODpeI5YQ3NEtC3K2-4" parent="Ki20ODpeI5YQ3NEtC3K2-1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="main(tyoe)" vertex="1">
+          <mxGeometry height="26" width="160" y="38" as="geometry" />
+        </mxCell>
+        <mxCell id="Ki20ODpeI5YQ3NEtC3K2-9" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Acount Dto" vertex="1">
+          <mxGeometry height="205" width="160" x="550" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="Ki20ODpeI5YQ3NEtC3K2-10" parent="Ki20ODpeI5YQ3NEtC3K2-9" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="제목&lt;div&gt;&lt;br&gt;&lt;div&gt;날짜&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;내용&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;수입,지출&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="179" width="160" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="Ki20ODpeI5YQ3NEtC3K2-15" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Acount Dao" vertex="1">
+          <mxGeometry height="320" width="160" x="310" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="Ki20ODpeI5YQ3NEtC3K2-16" parent="Ki20ODpeI5YQ3NEtC3K2-15" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ field: type" vertex="1">
+          <mxGeometry height="4" width="160" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="Ki20ODpeI5YQ3NEtC3K2-14" parent="Ki20ODpeI5YQ3NEtC3K2-15" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+          <mxGeometry height="8" width="160" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Ki20ODpeI5YQ3NEtC3K2-18" parent="Ki20ODpeI5YQ3NEtC3K2-15" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ insurt()&lt;div&gt;&lt;br&gt;&lt;div&gt;+ delelt()&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;+ update()&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;+ selectName()&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;+ selectMemo()&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;+ search()&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;+ allprint()&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;+ filrSave()&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;+ fileLoad()&lt;/div&gt;" vertex="1">
+          <mxGeometry height="282" width="160" y="38" as="geometry" />
+        </mxCell>
+        <mxCell id="Ki20ODpeI5YQ3NEtC3K2-21" edge="1" parent="1" source="Ki20ODpeI5YQ3NEtC3K2-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="Ki20ODpeI5YQ3NEtC3K2-18" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="505" y="210" />
+              <mxPoint x="505" y="210" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ki20ODpeI5YQ3NEtC3K2-27" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="235" y="200" />
+              <mxPoint x="160" y="200" />
+            </Array>
+            <mxPoint x="305" y="200" as="sourcePoint" />
+            <mxPoint x="160" y="160" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
